@@ -7,6 +7,9 @@ updates:
       day: "monday"
       time: "09:00"
       timezone: "America/Toronto"
+    cooldown:
+      default-days: 7
+      semver-major-days: 14
     open-pull-requests-limit: 5
     groups:
       production-dependencies:
@@ -34,6 +37,8 @@ updates:
       day: "monday"
       time: "09:00"
       timezone: "America/Toronto"
+    cooldown:
+      default-days: 7
     open-pull-requests-limit: 5
     groups:
       github-actions:

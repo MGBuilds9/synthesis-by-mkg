@@ -57,7 +57,7 @@
     "eslint": "^9.39.1",
     "eslint-config-next": "^16.1.6",
     "jsdom": "^29.0.2",
-    "vitest": "^4.1.0"
+    "vitest": "^4.1.12"
   },
   "overrides": {
     "cross-spawn": "7.1.0"

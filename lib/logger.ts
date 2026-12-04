@@ -1,6 +1,6 @@
 import winston from 'winston'
 import { prisma } from './prisma'
-import { ProviderType, ProviderLogLevel } from '@prisma/client'
+import { ProviderType, ProviderLogLevel } from '@/generated/prisma/enums'
 
 const logger = winston.createLogger({
   level: 'info',

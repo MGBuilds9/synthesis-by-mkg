@@ -32,7 +32,7 @@ A production-ready unified personal console that aggregates messages, files, and
 
 ### Prerequisites
 
-- Node.js 20+
+- Node.js 22+
 - PostgreSQL database
 - API keys for desired integrations
 

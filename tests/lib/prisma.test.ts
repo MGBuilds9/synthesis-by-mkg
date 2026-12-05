@@ -1,12 +1,18 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest'
 
-// Mock PrismaClient before importing
-vi.mock('@prisma/client', () => {
+// Mock the generated client and driver before importing the singleton.
+vi.mock('@/generated/prisma/client', () => {
   return {
     PrismaClient: class PrismaClient {
       $connect = vi.fn()
       $disconnect = vi.fn()
     }
+  }
+})
+
+vi.mock('@prisma/adapter-pg', () => {
+  return {
+    PrismaPg: class PrismaPg {}
   }
 })
 

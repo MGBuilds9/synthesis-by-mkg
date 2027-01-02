@@ -1,6 +1,17 @@
 import { execSync } from 'node:child_process'
 import { mkdirSync, writeFileSync } from 'node:fs'
 
+function gitHead() {
+  try {
+    return execSync('git rev-parse HEAD', {
+      encoding: 'utf8',
+      stdio: ['ignore', 'pipe', 'ignore'],
+    }).trim()
+  } catch {
+    return ''
+  }
+}
+
 const hostSha = [
   process.env.SOURCE_COMMIT,
   process.env.VERCEL_GIT_COMMIT_SHA,
@@ -13,7 +24,7 @@ const hostSha = [
   .map((value) => value?.trim())
   .find(Boolean)
 
-const sha = hostSha || execSync('git rev-parse HEAD', { encoding: 'utf8' }).trim()
+const sha = hostSha || gitHead() || 'unknown'
 
 mkdirSync('public', { recursive: true })
 writeFileSync('public/version.txt', `${sha}\n`)

@@ -19,5 +19,6 @@ export default defineConfig([
     "dist/**",
     "next-env.d.ts",
     "coverage/**",
+    "generated/**",
   ]),
 ]);

@@ -1,4 +1,4 @@
-import { AiProvider } from '@prisma/client'
+import { AiProvider } from '@/generated/prisma/enums'
 
 export const ALLOWED_MODELS: Record<AiProvider, string[]> = {
   OPENAI: [

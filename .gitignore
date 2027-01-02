@@ -10,6 +10,9 @@
 /.next/
 /out/
 
+# generated at build time from the commit SHA
+/public/version.txt
+
 # production
 /build
 

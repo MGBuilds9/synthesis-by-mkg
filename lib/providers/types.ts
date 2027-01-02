@@ -1,4 +1,4 @@
-import { ProviderType } from '@prisma/client'
+import { ProviderType } from '@/generated/prisma/enums'
 
 export interface ProviderConfig {
   accessToken: string

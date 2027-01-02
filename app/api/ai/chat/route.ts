@@ -5,7 +5,7 @@ import { authOptions } from '@/lib/auth'
 import { getLLMProvider } from '@/lib/providers/llm'
 import { retrieveAIContext, summarizeContext } from '@/lib/context/retrieval'
 import { ALLOWED_MODELS } from '@/lib/providers/llm/constants'
-import { AiProvider } from '@prisma/client'
+import { AiProvider } from '@/generated/prisma/enums'
 import { z } from 'zod'
 import logger from '@/lib/logger'
 

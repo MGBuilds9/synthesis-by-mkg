@@ -25,7 +25,6 @@ updates:
     labels:
       - "dependencies"
       - "keep"
-      - "needs-michael"
     commit-message:
       prefix: "chore"
       prefix-development: "chore(dev)"
@@ -48,4 +47,3 @@ updates:
       - "dependencies"
       - "ci"
       - "keep"
-      - "needs-michael"

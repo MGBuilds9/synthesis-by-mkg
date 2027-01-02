@@ -1,4 +1,4 @@
-import { AiProvider } from '@prisma/client'
+import { AiProvider } from '@/generated/prisma/enums'
 import { LLMProvider } from '../types'
 import { OpenAIProvider } from './openai'
 import { GeminiProvider } from './gemini'
